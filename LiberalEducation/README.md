@@ -1,7 +1,7 @@
 # Liberal Education
 
 > [!NOTE]
-> 原文查看 [微信公众号链接](https://mp.weixin.qq.com/s/RlWf-Qmt3gQX8oczHs_eKw) 或下载Word文档 [什么是自由教育（What Is Liberal Education）校正版](./什么是自由教育（What Is Liberal Education）校正版) 
+> 原文查看 [微信公众号链接](https://mp.weixin.qq.com/s/RlWf-Qmt3gQX8oczHs_eKw) 或下载Word文档 [什么是自由教育（What Is Liberal Education）校正版] 
 > 或者下载到本地的文件 [original.md](./docs/original.md)  
 > 逐段的解读查看 [parts.md](./docs/parts.md)
 
